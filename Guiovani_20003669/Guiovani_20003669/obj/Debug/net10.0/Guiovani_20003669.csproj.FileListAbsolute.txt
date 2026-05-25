@@ -1,0 +1,197 @@
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\appsettings.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.staticwebassets.runtime.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.staticwebassets.endpoints.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.exe
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.deps.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.runtimeconfig.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.dll
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.pdb
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.AssemblyInfoInputs.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.AssemblyInfo.cs
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.csproj.CoreCompileInputs.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.RazorAssemblyInfo.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.RazorAssemblyInfo.cs
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\bundle\Guiovani_20003669.styles.css
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\projectbundle\Guiovani_20003669.bundle.scp.css
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\tuugaztisl-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1rq7rf2qwi-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\h5djrm797g-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yqxo8kbwq4-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1v9rb12fdc-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\v2jlnmhzp3-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kqkdrhawaa-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ekzqydl46i-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\dzpprx3xri-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\7g4vmhrhgh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pwg613pjja-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\r7p1fc6wuw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\gkqefzhfeq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\8j5j4av7oy-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lswbhemlke-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\fd2pwtciy7-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ul3akadzuw-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\76j7emvs88-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\qr7ot0d9ag-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\or4up8nilo-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\c180mpor2d-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yo6b8lwxk5-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\g60w6jhftk-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\amxk6hyu79-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\wqooxefx2w-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\4urkxv37my-{0}-06098lyss8-06098lyss8.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\aqm11kt5z9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rfajj83b7p-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\2ni05xe3z6-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1gffljtenr-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ucaislbb4u-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\9sjvfuq5wd-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6br94323sr-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\2p0wwscc8y-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\e7ndt1jn3r-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6ngl2u5xc3-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ub76ohqots-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\fp1tgllmys-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\0x00914uq6-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\0tecp7z0n0-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\m1v19h5kq0-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\luax47g1db-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\znodceo9yp-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\h4vkdle1i5-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rkcjafplt3-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pbe2tjq3ls-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\sdmhgncmrm-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\wph583u8fc-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kjh7q5bl33-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\irh0wuw5if-{0}-356vix0kms-356vix0kms.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lwfo0wd3tr-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\szw2w6pqfk-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\89d96oxs1p-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\byglg5ognv-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\aix10qnjtd-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ze2iua8ogb-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yz4o35b7gn-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lmxkn121fk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\3aw62sdzc7-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rkeom359w5-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kxlpo3btn9-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6gla0abw20-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pe7cta0l52-{0}-rqtgipu196-rqtgipu196.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ct5ukfkqd3-{0}-rqtgipu196-rqtgipu196.gz
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.dll
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\refint\Guiovani_20003669.dll
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.pdb
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.genruntimeconfig.cache
+C:\Users\nesto\Desktop\DSA 3°\Prof. Arcides\Modulo 1\Practica 5\Ejercicios net aplicaciones web\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\ref\Guiovani_20003669.dll
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\appsettings.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.staticwebassets.runtime.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.staticwebassets.endpoints.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.exe
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.deps.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.runtimeconfig.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.dll
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\bin\Debug\net10.0\Guiovani_20003669.pdb
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.AssemblyInfoInputs.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.AssemblyInfo.cs
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.csproj.CoreCompileInputs.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.RazorAssemblyInfo.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.RazorAssemblyInfo.cs
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.sourcelink.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\bundle\Guiovani_20003669.styles.css
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\scopedcss\projectbundle\Guiovani_20003669.bundle.scp.css
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\tuugaztisl-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1rq7rf2qwi-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\h5djrm797g-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yqxo8kbwq4-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1v9rb12fdc-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\v2jlnmhzp3-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kqkdrhawaa-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ekzqydl46i-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\dzpprx3xri-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\7g4vmhrhgh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pwg613pjja-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\r7p1fc6wuw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\gkqefzhfeq-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\8j5j4av7oy-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lswbhemlke-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\fd2pwtciy7-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ul3akadzuw-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\76j7emvs88-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\qr7ot0d9ag-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\or4up8nilo-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\c180mpor2d-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yo6b8lwxk5-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\g60w6jhftk-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\amxk6hyu79-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\wqooxefx2w-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\4urkxv37my-{0}-06098lyss8-06098lyss8.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\aqm11kt5z9-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rfajj83b7p-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\2ni05xe3z6-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\1gffljtenr-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ucaislbb4u-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\9sjvfuq5wd-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6br94323sr-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\2p0wwscc8y-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\e7ndt1jn3r-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6ngl2u5xc3-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ub76ohqots-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\fp1tgllmys-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\0x00914uq6-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\0tecp7z0n0-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\m1v19h5kq0-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\luax47g1db-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\znodceo9yp-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\h4vkdle1i5-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rkcjafplt3-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pbe2tjq3ls-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\sdmhgncmrm-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\wph583u8fc-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kjh7q5bl33-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\irh0wuw5if-{0}-356vix0kms-356vix0kms.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lwfo0wd3tr-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\szw2w6pqfk-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\89d96oxs1p-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\byglg5ognv-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\aix10qnjtd-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ze2iua8ogb-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\yz4o35b7gn-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\lmxkn121fk-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\3aw62sdzc7-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\rkeom359w5-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\kxlpo3btn9-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\6gla0abw20-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\pe7cta0l52-{0}-rqtgipu196-rqtgipu196.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\compressed\ct5ukfkqd3-{0}-rqtgipu196-rqtgipu196.gz
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.dll
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\refint\Guiovani_20003669.dll
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.pdb
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\Guiovani_20003669.genruntimeconfig.cache
+C:\Users\guioj\Downloads\Guiovani_20003669\Guiovani_20003669\Guiovani_20003669\obj\Debug\net10.0\ref\Guiovani_20003669.dll
